@@ -1,60 +1,41 @@
-<div align="center">
-  <h1 style="border-bottom: none; margin-bottom: 0;">Elliton Luís</h1>
-  <p style="margin-top: 0; color: #A970FF; font-weight: bold;">Desenvolvedor Full-Stack</p>
-  
-  <a href="https://elliton-luis.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfólio-1C2128?style=for-the-badge&logo=vercel&logoColor=A970FF" alt="Portfólio" />
-  </a>
-</div>
+# Elliton Luís
 
-<br>
+<p><b style="color: #7C3AED;">Desenvolvedor Full-Stack · Laravel + Vue.js</b></p>
 
-<div align="left">
-  <p>
-    Focado na prática e na resolução de problemas reais. Meu forte é a versatilidade: já coloquei a mão em muita coisa e sei como tirar um projeto do zero e fazê-lo funcionar. Tenho um perfil altamente prático, gosto de colocar a mão na massa e testar ferramentas.
-  </p>
-  <p>
-    Meu foco é sempre entender o problema e construir sistemas unindo um back-end bem estruturado em <b>Laravel</b> com uma interface rápida e limpa em <b>Vue.js</b>.
-  </p>
-</div>
+Focado na prática e na resolução de problemas reais. Tiro projetos do zero e faço funcionarem.
+
+Back-end bem estruturado em **Laravel**, interface rápida e limpa em **Vue.js**.
+
+<p>
+  <a href="https://elliton-luis.vercel.app/">Portfólio</a> ·
+  <a href="https://www.linkedin.com/in/elliton-luis-correia-da-silva-junior-9779452b3/">LinkedIn</a> ·
+  <a href="mailto:ellitonluis.dev@gmail.com">Email</a>
+</p>
 
 ---
 
-### 💻 Tech Stack
+### Stack
 
-As principais ferramentas que utilizo hoje para desenvolver e manter minhas aplicações:
-
-<div align="center">
+<p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,vue,tailwind,bootstrap,linux,git&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,vue,tailwind,bootstrap,linux,git&theme=dark" alt="php, laravel, mysql, vue, tailwind, bootstrap, linux, git" />
   </a>
-</div>
+</p>
 
-<br>
+---
 
-### 📂 Projetos em Destaque
+### Projetos
 
 - **[AlphaLanches](https://github.com/Elliton-Luis/alphaLanches)** — Sistema de pedidos para lanchonete
-- **[FinTrack](https://github.com/Elliton-Luis/fintrack)** — Ferramenta de controle financeiro
-- **[Synapse](https://github.com/Elliton-Luis/synapse)** — Ferramenta CLI para criar commits padronizados no Git
+- **[FinTrack](https://github.com/Elliton-Luis/fintrack)** — Controle financeiro
+- **[Synapse](https://github.com/Elliton-Luis/synapse)** — CLI para commits padronizados no Git
 
+---
+
+<details>
+<summary><b>Atividade</b></summary>
 <br>
 
-### 👾 Contribuições & Atividade
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Elliton-Luis&theme=radical" alt="Stats" />
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Elliton-Luis&theme=radical" alt="Profile Details" />
-</div>
-<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Elliton-Luis&theme=dracula" alt="GitHub Stats" />
 
-### 🔗 Contato
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/elliton-luis-correia-da-silva-junior-9779452b3/">
-    <img src="https://img.shields.io/badge/LinkedIn-1C2128?style=for-the-badge&logo=linkedin&logoColor=A970FF" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ellitonluis.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1C2128?style=for-the-badge&logo=gmail&logoColor=A970FF" alt="Email" />
-  </a>
-</div>
+</details>
