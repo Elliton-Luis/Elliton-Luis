@@ -19,9 +19,10 @@
 ## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos" />
 
 <p align="center">
-  <a href="https://github.com/Elliton-Luis/alphaLanches"><img src="profile/project-alphalanches.svg" width="49%" alt="AlphaLanches — Sistema de pedidos para lanchonete" /></a>
-  <a href="https://github.com/Elliton-Luis/fintrack"><img src="profile/project-fintrack.svg" width="49%" alt="FinTrack — Controle financeiro" /></a>
-  <a href="https://github.com/Elliton-Luis/synapse"><img src="profile/project-synapse.svg" width="49%" alt="Synapse — CLI para commits padronizados no Git" /></a>
+  <a href="https://github.com/Elliton-Luis/manda-os"><img src="profile/project-manda-os.svg" width="49%" alt="manda-os — Ordens de Serviço com envio direto pelo WhatsApp" /></a>
+  <a href="https://github.com/Elliton-Luis/arkhe"><img src="profile/project-arkhe.svg" width="49%" alt="arkhe — Scaffolding de engenharia de software orientada por IA" /></a>
+  <a href="https://github.com/Elliton-Luis/estudio_historias"><img src="profile/project-estudio-historias.svg" width="49%" alt="estudio_historias — Transforme roteiros em vídeos com narração e legendas" /></a>
+  <a href="https://github.com/Elliton-Luis/A.T.L.A.S"><img src="profile/project-atlas.svg" width="49%" alt="A.T.L.A.S — Assistente pessoal executivo via Telegram em Go" /></a>
 </p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
