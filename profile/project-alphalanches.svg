@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 132" width="100%" role="img" aria-label="AlphaLanches — Sistema de pedidos para lanchonete">
+  <defs>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11131b" />
+      <stop offset="100%" stop-color="#151724" />
+    </linearGradient>
+  </defs>
+  <rect width="430" height="132" rx="12" fill="url(#card-grad)" />
+  <rect x="0.5" y="0.5" width="429" height="131" rx="12" fill="none" stroke="#22263b" stroke-width="1" />
+  <rect x="0" y="20" width="3" height="92" rx="1.5" fill="#7c3aed" />
+
+  <text x="24" y="34" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">SISTEMA WEB</text>
+  <text x="406" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">↗</text>
+
+  <text x="24" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">AlphaLanches</text>
+  <text x="24" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Sistema de pedidos para lanchonete</text>
+
+  <text x="24" y="114" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">github.com/Elliton-Luis/alphaLanches</text>
+</svg>

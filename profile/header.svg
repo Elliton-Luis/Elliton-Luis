@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="100%" role="img" aria-label="Elliton Luís — Desenvolvedor Full-Stack · Laravel + Vue.js">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d14" />
+      <stop offset="55%" stop-color="#11131b" />
+      <stop offset="100%" stop-color="#151326" />
+    </linearGradient>
+    <radialGradient id="glow-purple" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.4" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="880" height="200" rx="14" fill="url(#bg-grad)" />
+  <rect width="880" height="200" rx="14" fill="url(#grid)" />
+  <rect width="880" height="200" rx="14" fill="url(#glow-purple)" />
+  <rect width="880" height="200" rx="14" fill="url(#glow-cyan)" />
+  <rect x="0.5" y="0.5" width="879" height="199" rx="14" fill="none" stroke="#24283b" stroke-width="1" />
+
+  <!-- Top accent bar -->
+  <rect x="36" y="34" width="44" height="3" rx="1.5" fill="url(#accent-line)" />
+  <text x="92" y="39" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">FULL-STACK DEVELOPER</text>
+
+  <!-- Main Name -->
+  <text x="36" y="96" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Elliton Luís</text>
+
+  <!-- Subtitle -->
+  <text x="36" y="132" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">
+    Back-end estruturado em <tspan fill="#a78bfa" font-weight="600">Laravel</tspan> · Interfaces rápidas em <tspan fill="#a78bfa" font-weight="600">Vue.js</tspan>
+  </text>
+
+  <!-- Bottom tags -->
+  <g transform="translate(36, 154)">
+    <rect x="0" y="0" width="116" height="24" rx="12" fill="#181b28" stroke="#2e334d" stroke-width="1" />
+    <circle cx="14" cy="12" r="3.5" fill="#22d3ee" />
+    <text x="25" y="16" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">PHP / Laravel</text>
+
+    <rect x="126" y="0" width="96" height="24" rx="12" fill="#181b28" stroke="#2e334d" stroke-width="1" />
+    <circle cx="140" cy="12" r="3.5" fill="#a78bfa" />
+    <text x="151" y="16" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Vue.js</text>
+
+    <rect x="232" y="0" width="92" height="24" rx="12" fill="#181b28" stroke="#2e334d" stroke-width="1" />
+    <circle cx="246" cy="12" r="3.5" fill="#7c3aed" />
+    <text x="257" y="16" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">MySQL</text>
+  </g>
+
+  <!-- Decorative right code block -->
+  <g transform="translate(650, 44)" opacity="0.85">
+    <rect x="0" y="0" width="194" height="112" rx="10" fill="#0d0f17" stroke="#23273a" stroke-width="1" />
+    <circle cx="16" cy="16" r="3.5" fill="#475569" />
+    <circle cx="28" cy="16" r="3.5" fill="#475569" />
+    <circle cx="40" cy="16" r="3.5" fill="#475569" />
+    <line x1="0" y1="30" x2="194" y2="30" stroke="#1e2235" stroke-width="1" />
+    <text x="16" y="52" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">01</text>
+    <text x="38" y="52" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">focus:</text>
+    <text x="84" y="52" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">"practice"</text>
+
+    <text x="16" y="72" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">02</text>
+    <text x="38" y="72" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">build:</text>
+    <text x="84" y="72" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">"0 -&gt; prod"</text>
+
+    <text x="16" y="92" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">03</text>
+    <text x="38" y="92" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">stack:</text>
+    <text x="84" y="92" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">"full-stack"</text>
+  </g>
+</svg>
