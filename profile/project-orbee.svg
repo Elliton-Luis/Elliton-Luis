@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 156" width="100%" role="img" aria-label="orbee — Chamadas de áudio, vídeo e tela extremamente leves e ilimitadas via WebRTC P2P Mesh">
+  <defs>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+  </defs>
+  <rect width="430" height="156" rx="12" fill="url(#card-grad)" />
+  <rect x="0.5" y="0.5" width="429" height="155" rx="12" fill="none" stroke="#30363d" stroke-width="1" />
+  <rect x="0" y="20" width="3" height="116" rx="1.5" fill="#2f81f7" />
+
+  <text x="24" y="34" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">TYPESCRIPT · WEBRTC P2P</text>
+  <text x="406" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">↗</text>
+
+  <text x="24" y="62" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">orbee</text>
+  <text x="24" y="88" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Chamadas de áudio, vídeo e tela extremamente</text>
+  <text x="24" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">leves e ilimitadas via WebRTC P2P Mesh.</text>
+
+  <text x="24" y="140" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">github.com/Elliton-Luis/orbee</text>
+</svg>

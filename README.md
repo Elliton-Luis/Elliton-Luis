@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://github.com/Elliton-Luis/manda-os"><img src="profile/project-manda-os.svg" width="49%" alt="manda-os — Micro-SaaS mobile-first de Ordens de Serviço com fotos 720p, envio no WhatsApp e selo de garantia antifalsificação (HMAC-SHA256 + QR Code)" /></a>
   <a href="https://github.com/Elliton-Luis/arkhe"><img src="profile/project-arkhe.svg" width="49%" alt="arkhe — Construa sua aplicação com vibecoding da melhor forma possível" /></a>
-  <a href="https://github.com/Elliton-Luis/estudio_historias"><img src="profile/project-estudio-historias.svg" width="49%" alt="estudio_historias — Transforme roteiros em vídeos com narração, trilha e legendas" /></a>
+  <a href="https://github.com/Elliton-Luis/orbee"><img src="profile/project-orbee.svg" width="49%" alt="orbee — Chamadas de áudio, vídeo e tela extremamente leves e ilimitadas via WebRTC P2P Mesh" /></a>
   <a href="https://github.com/Elliton-Luis/A.T.L.A.S"><img src="profile/project-atlas.svg" width="49%" alt="A.T.L.A.S — Agente pessoal universal com tom Socrático" /></a>
 </p>
 
