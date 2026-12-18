@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Elliton Luís — Desenvolvedor Full-Stack · Laravel + Vue.js" />
+<img src="profile/header.svg" width="100%" alt="Elliton Luís — Full-Stack Developer · Faço acontecer, independente de tecnologia" />
 
 <br/>
 
@@ -29,12 +29,12 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,vue,tailwind,bootstrap,linux,git&theme=dark&perline=8" alt="PHP, Laravel, MySQL, Vue.js, Tailwind CSS, Bootstrap, Linux e Git" />
+    <img src="https://skillicons.dev/icons?i=python,postgres,redis,php,laravel,vue,linux,git&theme=dark&perline=8" alt="Python, PostgreSQL, Redis, PHP, Laravel, Vue.js, Linux e Git" />
   </a>
 </p>
 
 <p align="center">
-  <kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>MySQL</kbd> <kbd>Vue.js</kbd> <kbd>Tailwind CSS</kbd> <kbd>Bootstrap</kbd> <kbd>Linux</kbd> <kbd>Git</kbd>
+  <kbd>Python</kbd> <kbd>PostgreSQL</kbd> <kbd>Redis</kbd> <kbd>Turso</kbd> <kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>Vue.js</kbd> <kbd>Linux</kbd> <kbd>Git</kbd>
 </p>
 
 ## <img src="profile/title-activity.svg" width="880" alt="04 / Atividade" />
@@ -47,6 +47,6 @@
 
 <div align="center">
 
-<img src="profile/footer.svg" width="100%" alt="Elliton Luís · Laravel + Vue.js · Evolução contínua com IA" />
+<img src="profile/footer.svg" width="100%" alt="Elliton Luís · Faço acontecer, independente de tecnologia · IA + Código" />
 
 </div>
