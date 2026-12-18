@@ -4,16 +4,16 @@
 
 <br/>
 
-<a href="https://elliton-luis.vercel.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-7c3aed?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/elliton-luis-correia-da-silva-junior-9779452b3/"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
-<a href="mailto:ellitonluis.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-11131b?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
+<a href="https://elliton-luis.vercel.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-ea580c?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/elliton-luis-correia-da-silva-junior-9779452b3/"><img src="https://img.shields.io/badge/LINKEDIN-140c0a?style=for-the-badge&logo=linkedin&logoColor=fb923c" alt="LinkedIn" /></a>
+<a href="mailto:ellitonluis.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-140c0a?style=for-the-badge&logo=gmail&logoColor=f97316" alt="Email" /></a>
 
 </div>
 
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Focado na prática e na resolução de problemas reais. Tiro projetos do zero e faço funcionarem. Back-end bem estruturado em Laravel, interface rápida e limpa em Vue.js." />
+  <img src="profile/about-card.svg" width="880" alt="Torno ideias em realidade: todo dia um projeto novo, todo dia um aprendizado novo. Evolução contínua usando IA para fazer as coisas acontecerem, do zero à produção." />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos" />
@@ -47,6 +47,6 @@
 
 <div align="center">
 
-<img src="profile/footer.svg" width="100%" alt="Elliton Luís · Laravel + Vue.js · Focado na prática" />
+<img src="profile/footer.svg" width="100%" alt="Elliton Luís · Laravel + Vue.js · Evolução contínua com IA" />
 
 </div>
