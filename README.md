@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://elliton-luis.vercel.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-ea580c?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/elliton-luis-correia-da-silva-junior-9779452b3/"><img src="https://img.shields.io/badge/LINKEDIN-140c0a?style=for-the-badge&logo=linkedin&logoColor=fb923c" alt="LinkedIn" /></a>
-<a href="mailto:ellitonluis.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-140c0a?style=for-the-badge&logo=gmail&logoColor=f97316" alt="Email" /></a>
+<a href="https://elliton-luis.vercel.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-1f6feb?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/elliton-luis-correia-da-silva-junior-9779452b3/"><img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
+<a href="mailto:ellitonluis.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email" /></a>
 
 </div>
 
